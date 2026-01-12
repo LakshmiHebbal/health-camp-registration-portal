@@ -1,38 +1,133 @@
-.App {
+/* Global reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f7fb;
+}
+
+/* HEADER */
+.navbar {
+  background-color: #0d5bd8;
+  color: white;
+  padding: 35px 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.navbar h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.navbar p {
+  margin-top: 10px;
+  font-size: 16px;
+  opacity: 0.9;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* LOGIN / CARD */
+.card {
+  background-color: #ffffff;
+  width: 65%;
+  margin: 40px auto;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* INPUTS & SELECT */
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  border: 1px solid #bfc5cc;
+  border-radius: 4px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #0d5bd8;
+}
+
+/* BUTTON */
+button {
+  background-color: #0d5bd8;
   color: white;
+  padding: 10px 22px;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #084bb5;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* NAV RIGHT (WELCOME + LOGOUT) */
+.nav-right {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-right span {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-right button {
+  background-color: white;
+  color: #0d5bd8;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: none;
+}
+
+/* TABLE (FOR PARTICIPANTS PAGE) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #0d5bd8;
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+    padding: 25px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .navbar h1 {
+    font-size: 26px;
   }
 }
